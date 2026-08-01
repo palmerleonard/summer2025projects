@@ -1,4 +1,4 @@
-# summer2025projects
+# Summer 2025 Projects
 1) Home Buyer Data Cleaning (SQL)
 What the project does:
 - Cleans messy buyer data so it follows the same rules.
